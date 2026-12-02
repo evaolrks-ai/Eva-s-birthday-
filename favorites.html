@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favorites — Eva's Birthday</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">E.</a>
+
+    <nav>
+      <a href="index.html">Gallery</a>
+      <a class="active" href="favorites.html">Favorites <span id="favoriteCount">0</span></a>
+    </nav>
+
+    <span class="header-date">28 NOVEMBER 2026</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">YOUR PERSONAL SELECTION</p>
+      <h1>Favorites</h1>
+      <p class="date">The moments you loved most.</p>
+      <div class="separator"></div>
+    </section>
+
+    <section class="gallery">
+      <div class="gallery-heading">
+        <span>YOUR FAVORITES</span>
+        <span id="photoCount">0 PHOTOGRAPHS</span>
+      </div>
+
+      <div class="photo-grid" id="photoGrid"></div>
+
+      <p class="empty" id="emptyState" hidden>
+        Your favorite photographs will appear here.
+      </p>
+    </section>
+  </main>
+
+  <div class="viewer" id="viewer">
+    <button class="close" id="close" aria-label="Close viewer"></button>
+    <button class="arrow prev" id="prev" aria-label="Previous photo"></button>
+
+    <div class="viewer-inner">
+      <div class="image-container">
+        <img id="largePhoto" alt="Birthday photograph">
+      </div>
+
+      <div class="viewer-controls">
+        <span id="photoNumber"></span>
+
+        <div class="actions">
+          <button id="download">↓ Download</button>
+          <button id="favorite">♡ Add to favorites</button>
+          <button id="share">↗ Share</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow next" id="next" aria-label="Next photo"></button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <span>MADE OF MEMORIES</span>
+    <span>EVA'S BIRTHDAY · 2026</span>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
